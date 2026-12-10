@@ -9,6 +9,22 @@ CloudOps Sentinel is a full-stack monitoring application for a registry of serve
 - **Monitoring** plots up to 50 recent samples in chronological order. The dashboard shows observation times and labels samples older than two minutes as historical when fetched.
 - **Incidents** displays captured evidence and lifecycle status with cursor pagination. Operators can acknowledge or resolve incidents through the API.
 
+## Application Screenshots
+
+CloudOps Sentinel provides a dashboard for monitoring server health, tracking resource utilization, and managing infrastructure incidents.
+
+### 1. Infrastructure Overview
+![CloudOps Sentinel Overview](docs/screenshots/overview.png)
+
+### 2. Recent Incidents
+![Recent Incidents Dashboard](docs/screenshots/overview-incidents.png)
+
+### 3. Server Inventory
+![Server Inventory](docs/screenshots/servers.png)
+
+### 4. Resource Monitoring
+![Resource Monitoring](docs/screenshots/monitoring.png)
+
 ## Technology stack
 
 | Layer | Implementation |
@@ -123,6 +139,12 @@ Metrics history and incident lists accept `limit` (1–200, default 50) and `cur
 | CSS | 7.50 KB | 7.50 KB |
 
 The main entry shrank by **480.57 KB (64.0%)**. React loads each page on navigation through `lazy()` and `Suspense`, while the header and sidebar stay mounted. The chart renderer is a separate **411.70 KB** chunk requested when readings are available to plot. The reduction measures the entry file; users who visit chart views download additional JavaScript.
+
+## AI Development Experience – Code0
+
+Code0 was used during backend API development, metrics collection, incident management, frontend integration, and performance optimization.
+
+Five development activities, including Code0 assistance, independent verification, and outcomes, are documented in the [Code0 Development Report](CODE0_DEVELOPMENT_REPORT.md).
 
 ## Testing and verification
 
