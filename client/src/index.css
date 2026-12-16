@@ -1,4 +1,31 @@
-:root{font-family:Inter,"Segoe UI",sans-serif;color:#edf0f8;background:#0b0f19;color-scheme:dark;font-synthesis:none;-webkit-font-smoothing:antialiased;--line:#293041;--muted:#a0aac0;--violet:#baabff;--panel:#141a27}
+:root{
+  --canvas:#0e1216;
+  --shell:#12181d;
+  --panel:#171e24;
+  --raised:#202a32;
+  --line:#303d46;
+  --edge:#637987;
+  --text:#edf3f6;
+  --muted:#a5b5bf;
+  --accent:#75d4de;
+  --tint:#19353e;
+  --ok:#78d5af;
+  --warning:#efbc66;
+  --alert:#f28a86;
+  --sans:"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;
+  --mono:"Cascadia Mono",Consolas,ui-monospace,monospace;
+  font-family:var(--sans);
+  color:var(--text);
+  background:var(--canvas);
+  color-scheme:dark;
+  font-variant-numeric:tabular-nums;
+  scrollbar-color:var(--edge) var(--shell);
+  caret-color:var(--accent);
+  text-underline-offset:.2em;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--accent);color:var(--canvas)}
+h1,h2{font-family:"Segoe UI Variable Display",var(--sans)}
 *{box-sizing:border-box}
 body{margin:0;min-width:280px}
 h1,h2,h3,p{margin:0}
@@ -6,7 +33,7 @@ button,input{font:inherit}
 button,a{touch-action:manipulation}
 button{cursor:pointer;color:inherit}
 a{color:inherit;text-decoration:none}
-button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 svg{flex-shrink:0}
 button{background:none;border:0}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
