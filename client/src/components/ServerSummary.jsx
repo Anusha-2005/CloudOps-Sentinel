@@ -2,7 +2,7 @@ import { CircleAlert, CircleCheck, Server, TriangleAlert } from 'lucide-react'
 import StatCard from './StatCard'
 import { countServers } from '../api/dashboardApi'
 
-const stats = [['Total Servers', Server, 'violet'], ['Healthy Servers', CircleCheck, 'healthy'],
+const stats = [['Total Servers', Server, 'total'], ['Healthy Servers', CircleCheck, 'healthy'],
   ['Warning Servers', TriangleAlert, 'warning'], ['Critical Servers', CircleAlert, 'critical']]
 
 export default function ServerSummary({ servers }) {

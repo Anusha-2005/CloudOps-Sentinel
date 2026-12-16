@@ -6,7 +6,7 @@ import ServerInventory from '../components/ServerInventory'
 export default function Servers() {
   const inventory = useDashboardData('servers')
   return <main>
-    <div className="page-intro"><div><h2>Server inventory</h2><p>Health across your registered servers.</p></div></div>
+    <div className="page-intro"><h2>Server inventory</h2></div>
     <RequestState state={inventory} label="Server inventory" />
     <ServerSummary servers={inventory.data} />
     {inventory.data && <section><ServerInventory servers={inventory.data} /></section>}
