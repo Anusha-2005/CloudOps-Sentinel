@@ -11,6 +11,19 @@ CloudOps Sentinel is a full-stack monitoring application for a registry of serve
 
 ## Application Screenshots
 
+
+### Infrastructure Overview
+![CloudOps Sentinel Overview](docs/screenshots/overview.png)
+
+### Recent Incidents
+![Recent Incidents Dashboard](docs/screenshots/overview-incidents.png)
+
+### Server Inventory
+![Server Inventory](docs/screenshots/servers.png)
+
+### Resource Monitoring
+![Resource Monitoring](docs/screenshots/monitoring.png)
+
 CloudOps Sentinel provides a dashboard for monitoring server health, tracking resource utilization, and managing infrastructure incidents.
 
 ## Technology stack
