@@ -13,18 +13,6 @@ CloudOps Sentinel is a full-stack monitoring application for a registry of serve
 
 CloudOps Sentinel provides a dashboard for monitoring server health, tracking resource utilization, and managing infrastructure incidents.
 
-### 1. Infrastructure Overview
-![CloudOps Sentinel Overview](docs/screenshots/overview.png)
-
-### 2. Recent Incidents
-![Recent Incidents Dashboard](docs/screenshots/overview-incidents.png)
-
-### 3. Server Inventory
-![Server Inventory](docs/screenshots/servers.png)
-
-### 4. Resource Monitoring
-![Resource Monitoring](docs/screenshots/monitoring.png)
-
 ## Technology stack
 
 | Layer | Implementation |
@@ -140,12 +128,6 @@ Metrics history and incident lists accept `limit` (1–200, default 50) and `cur
 
 The main entry shrank by **480.57 KB (64.0%)**. React loads each page on navigation through `lazy()` and `Suspense`, while the header and sidebar stay mounted. The chart renderer is a separate **411.70 KB** chunk requested when readings are available to plot. The reduction measures the entry file; users who visit chart views download additional JavaScript.
 
-## AI Development Experience – Code0
-
-Code0 was used during backend API development, metrics collection, incident management, frontend integration, and performance optimization.
-
-Five development activities, including Code0 assistance, independent verification, and outcomes, are documented in the [Code0 Development Report](CODE0_DEVELOPMENT_REPORT.md).
-
 ## Testing and verification
 
 From the repository root:
@@ -181,3 +163,12 @@ The API currently exposes unauthenticated read and write endpoints. Keep a demon
 - Add a real telemetry ingestion adapter alongside the simulator.
 - Define retention and archival policies for samples and incidents.
 - Add integration tests against a disposable MongoDB instance and browser tests for the dashboard workflow.
+
+
+## AI Development Experience – Code0
+
+Code0 was used during backend API development, metrics collection, incident management, frontend integration, and performance optimization.
+
+Five development activities, including independent verification and outcomes, are documented here:
+
+[View Code0 Development Report](CODE0_DEVELOPMENT_REPORT.md)
